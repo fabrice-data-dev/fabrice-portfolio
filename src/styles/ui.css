@@ -1,0 +1,68 @@
+.container{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+/* --- Boutons Liens (GitHub/LinkedIn/Email) --- */
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background-color: transparent;
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 120ms ease, background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.btn-link:hover {
+  background-color: rgba(37, 99, 235, 0.12);
+  border-color: rgba(37, 99, 235, 0.38);
+  color: var(--text);
+  transform: translateY(-1px);
+}
+
+.btn-link:active {
+  transform: translateY(0px);
+}
+
+/* --- Cartes Projets (cliquables) --- */
+.project-card {
+  display: block;
+  padding: 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 140ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.project-card:hover {
+  background-color: var(--card-hover);
+  border-color: rgba(37, 99, 235, 0.45);
+  transform: translateY(-2px);
+}
+.project-meta{
+  opacity: 0.85;
+  font-size: 13px;
+}
+
+.project-title{
+  font-size: 16px;
+  font-weight: 650;
+  margin: 6px 0;
+}
+
+.project-stack{
+  opacity: 0.9;
+  font-size: 13px;
+}
+
+.section-title{
+  font-size: 20px;
+  margin: 0 0 12px;
+}
